@@ -1,0 +1,4 @@
+Boletim escolar do aluno João:
+- Matemática: 9.0
+- Português: 8.5
+- História: 7.5
